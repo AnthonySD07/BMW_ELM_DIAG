@@ -1,1 +1,1 @@
-# BMW_ELM_DIAG
+# BMW Diagnostic Pro
